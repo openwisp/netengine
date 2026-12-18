@@ -1,16 +1,8 @@
 netengine
 =========
 
-.. image:: https://landscape.io/github/openwisp/netengine/master/landscape.svg
-    :target: https://landscape.io/github/openwisp/netengine/master
-    :alt: Code Health
-
-.. image:: https://requires.io/github/openwisp/netengine/requirements.svg?branch=master
-    :target: https://requires.io/github/openwisp/netengine/requirements/?branch=master
-    :alt: Requirements Status
-
 .. image:: https://badge.fury.io/py/netengine.svg
-    :target: http://badge.fury.io/py/netengine
+    :target: https://pypi.org/project/netengine/
 
 ----
 
