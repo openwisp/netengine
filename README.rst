@@ -15,7 +15,7 @@ Documentation: http://netengine.rtfd.org
 Supported Python Versions
 -------------------------
 
-NetEngine supports Python 3.11, 3.12, and 3.13.
+NetEngine supports Python 3.11, 3.12, 3.13, 3.14, and 3.15.
 
 Contribute
 ----------
